@@ -10,6 +10,20 @@
 
 ### Heroku Deployment:
 
+Objective:
+
+Making changes to Heroku app and deploying it to cloud
+
+Implementation:
+
+Create a Heroku account on www.heroku.com
+
+Download and install Heroku-CLI
+
+Verify the below commands after installing
+
+
+
 
 
 
