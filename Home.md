@@ -20,13 +20,19 @@ Create a Heroku account on www.heroku.com
 
 Download and install Heroku-CLI
 
+Created a package.json file because it is an web application when i began to add to an existing application:
+
+![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-3.PNG)
+
 Verify the below commands after installing
 
 ![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i-10.png)
 
-![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-3.PNG)
+Then created a Heroku app using the command line and then linked it to the master branch (weather web service) for the git repo created for it:
 
 ![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-1.PNG)
+
+And it has been deployed and the following is the output:
 
 ![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-2.PNG)
 
