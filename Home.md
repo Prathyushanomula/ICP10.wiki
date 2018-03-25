@@ -26,6 +26,7 @@ Verify the below commands after installing
 
 ![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-1.PNG)
 
+![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-1.PNG)
 
 
 
