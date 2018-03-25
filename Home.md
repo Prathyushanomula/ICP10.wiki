@@ -22,6 +22,7 @@ Download and install Heroku-CLI
 
 Verify the below commands after installing
 
+![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i-10.png)
 
 
 
