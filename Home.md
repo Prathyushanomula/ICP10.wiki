@@ -16,9 +16,12 @@ Making changes to Heroku app and deploying it to cloud
 
 Implementation:
 
-Create a Heroku account on www.heroku.com
+* Create a Heroku account on www.heroku.com
 
-Download and install Heroku-CLI
+* Download and install Heroku-CLI
+
+* Verify the commands after installing
+
 
 Created a package.json file because it is an web application when i began to add to an existing application:
 
