@@ -42,7 +42,7 @@ Then created a Heroku app using the command line and then linked it to the maste
 
 And it has been deployed and the following is the output:
 
-![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/i10-2.PNG)
+![](https://github.com/Prathyushanomula/ICP10/blob/master/documentation/out.PNG)
 
 
 
