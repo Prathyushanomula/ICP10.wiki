@@ -13,6 +13,8 @@
 
 ### Partner's wiki link: 
 
+https://github.com/SASLEENREZA/ASE-ICPs/wiki/ICP-10
+
 ### Heroku Deployment:
 
 Objective:
